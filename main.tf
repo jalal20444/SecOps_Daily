@@ -10,6 +10,7 @@ terraform {
     bucket = "decmber-workspace01"
     key    = "workspace01/terraform.tfstate"
     region = "ap-southeast-2"
+    dynamodb_table = "dynamodb-state-locking"
   }
 }
 
